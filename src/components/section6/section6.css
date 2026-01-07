@@ -1,0 +1,24 @@
+.section6{
+    max-width: 1272px;
+    margin: auto;
+}
+.section6 h1{
+    display: flex;
+    justify-content: center;
+    color: #2E363E;
+}
+.section6 p{
+    display: flex;
+    justify-content: center;
+    color: #2E363E;
+    padding-top: 10px;
+}
+.section66{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 50px;
+}
+.section66 img{
+    width: 410px;
+    padding-top: 10px;
+}
